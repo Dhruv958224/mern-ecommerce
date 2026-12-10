@@ -1,0 +1,14 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+
+# Environment variables (IMPORTANT)
+.env
+.env.*
+**/.env
+**/.env.*
+
+# Allow example environment files
+!.env.example
+!**/.env.example
